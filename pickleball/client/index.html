@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DINK! Pickleball</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2244%22 fill=%22%23d8ff3a%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{ "imports": { "three": "/vendor/three.module.js", "three/addons/": "/vendor/addons/" } }</script>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <div id="ui"></div>
+  <div class="loading">Loading DINK!…</div>
+  <script>
+    // Fonts load in the background so a slow or blocked font request never holds up the game.
+    try { var f = document.createElement('link'); f.rel = 'stylesheet'; f.href = 'https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap'; document.head.appendChild(f); } catch (e) {}
+    // Show startup errors instead of a blank page.
+    window.addEventListener('error', function (e) { var l = document.querySelector('.loading'); if (l) l.textContent = 'Could not start: ' + (e.message || 'unknown error'); });
+  </script>
+  <noscript><div class="fatal">DINK! needs JavaScript enabled.</div></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

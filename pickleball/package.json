@@ -1,0 +1,21 @@
+{
+  "name": "dink-pickleball",
+  "version": "1.0.0",
+  "description": "DINK! - a 3D pickleball game with online multiplayer",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "node scripts/build-single.mjs",
+    "test": "node test/sim-test.mjs && node test/net-test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "three": "0.170.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2"
+  }
+}

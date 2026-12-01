@@ -1,0 +1,10 @@
+# One-click deploy on Render (free web service). Push this folder to GitHub,
+# then in Render choose New > Blueprint and point it at the repo.
+services:
+  - type: web
+    name: dink-pickleball
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
